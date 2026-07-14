@@ -1,0 +1,6 @@
+# Regel-Zone: nur per PR mit Owner-Freigabe (Demo-Owner).
+/AGENTS.md   @FermainPariz
+/CLAUDE.md   @FermainPariz
+/.github/    @FermainPariz
+/registry/   @FermainPariz
+/hooks/      @FermainPariz

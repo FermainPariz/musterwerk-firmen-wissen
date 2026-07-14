@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Lokaler Nie-Zonen-Schutz: ruft den gemeinsamen Scanner (dieselbe Logik wie die CI).
+# Aktivieren: git config core.hooksPath hooks
+set -u
+HIER="$(cd "$(dirname "$0")" && pwd)"
+
+# Optional lokal: gitleaks als breite Secret-Zusatzerkennung (Warnung, wenn nicht da).
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks protect --staged --redact --no-banner >/dev/null 2>&1 \
+    || { echo "BLOCKIERT: gitleaks meldet ein mögliches Secret (gitleaks protect --staged --verbose)" >&2; exit 1; }
+else
+  echo "Hinweis: gitleaks nicht installiert (brew install gitleaks). Eingebaute Muster greifen trotzdem." >&2
+fi
+
+exec "$HIER/nie-zone-scan.sh" staged

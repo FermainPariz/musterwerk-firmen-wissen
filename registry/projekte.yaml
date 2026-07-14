@@ -1,0 +1,29 @@
+# Die eine Zuordnungsdatei: Projekt -> Repo -> Status -> Beteiligte.
+# Zone 2: dienstliche Fakten, keine Bewertungen. FIKTIVES DEMO (Musterwerk Digital GmbH).
+#
+# Owner: lena-berg (Demo) · Stand: 14.07.2026
+
+meta:
+  firma: "Musterwerk Digital GmbH (fiktives Demo-Unternehmen)"
+  kurator: lena-berg
+  git_host: "github.com/FermainPariz"     # Demo-Owner
+  standard_assistent: claude
+
+projekte:
+  - name: cafe-morgentau
+    kunde: "Café Morgentau (fiktiv)"
+    repo: FermainPariz/musterwerk-projekt-cafe-morgentau
+    status: laufend
+    po: lena-berg
+    beteiligte: [lena-berg, jonas-feld, mara-kuehn]
+    naechster_schritt: "Startseite abnehmen lassen, dann Unterseiten"
+
+  - name: werkbank-intern
+    kunde: "intern"
+    repo: null      # noch kein eigenes Repo, geplant
+    status: idee
+    po: tim-roth
+    beteiligte: [tim-roth]
+    naechster_schritt: "Internes Angebots-Tool skizzieren"
+
+# Hinweis: Beteiligte sind fiktive Beispiel-Handles, keine echten GitHub-Konten.
